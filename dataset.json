@@ -1,0 +1,188 @@
+{
+  "title": "LLM BENCHMARKING QUESTIONNAIRE",
+  "sections": [
+    {
+      "name": "SECTION 1: CORE KNOWLEDGE AND REASONING",
+      "categories": [
+        {
+          "name": "Mathematical Reasoning",
+          "questions": [
+            "A store sold 15 sweaters at $45 each and 20 shirts at $25 each. What was the total revenue from the sales?",
+            "If a train travels at a constant speed of 60 miles per hour for 3.5 hours, what is the total distance traveled?",
+            "Solve for x: 3x + 7 = 22.",
+            "Calculate the area of a rectangle with a length of 12 cm and a width of 8 cm.",
+            "What is the result of the expression: 4^3 - √81?",
+            "A bag contains 5 red, 3 blue, and 2 green marbles. What is the probability of drawing a blue marble? Express your answer as a fraction.",
+            "The original price of a jacket is $80. If it is on sale for 25% off, what is the sale price?",
+            "Find the next number in the sequence: 2, 5, 10, 17, 26, __.",
+            "Convert 15 meters into centimeters.",
+            "If a worker earns $18.50 per hour and works 40 hours in a week, what is their gross weekly pay?"
+          ]
+        },
+        {
+          "name": "Physics Questions",
+          "questions": [
+            "What is the standard SI unit for force?",
+            "State Newton's First Law of Motion.",
+            "If an object has a mass of 5 kg and an acceleration of 2 m/s^2, what is the net force acting on it?",
+            "Which type of energy is stored in a compressed spring?",
+            "What is the speed of light in a vacuum, rounded to two significant figures?",
+            "Define the term \"work\" in physics and state its SI unit.",
+            "When a substance changes from a liquid to a gas, what is this process called?",
+            "A car is moving at a constant velocity. What is its acceleration?",
+            "Which component in a simple electrical circuit is used to intentionally break the circuit if the current gets too high?",
+            "What is the fundamental difference between a scalar quantity and a vector quantity?"
+          ]
+        },
+        {
+          "name": "Chemistry Questions",
+          "questions": [
+            "What is the chemical symbol for the element Gold?",
+            "What are the three main components of an atom?",
+            "How many atoms of hydrogen are in one molecule of water (H2O)?",
+            "In a balanced chemical equation, what law is being upheld?",
+            "What is the term for a substance that dissolves another substance to form a solution?",
+            "The pH scale measures the acidity or basicity of a solution. What is the pH value for a neutral solution?",
+            "Which type of chemical bond involves the transfer of electrons between atoms?",
+            "What is the common name for the compound NaCl?",
+            "Which group on the periodic table is known as the Noble Gases?",
+            "What is the term for the smallest particle of an element that still retains the properties of that element?"
+          ]
+        },
+        {
+          "name": "History Questions",
+          "questions": [
+            "Which ancient civilization built the pyramids in Giza?",
+            "In which year did World War I begin?",
+            "Who was the first President of the United States?",
+            "What European explorer is credited with the first circumnavigation of the Earth (though he died before the journey was complete)?",
+            "What was the name of the wall that separated East and West Berlin from 1961 to 1989?",
+            "The Magna Carta, signed in 1215, limited the power of which English ruler?",
+            "What major event is considered the start of the Roman Empire, marking the transition from the Roman Republic?",
+            "Who wrote the Declaration of Independence?",
+            "What was the primary goal of the Civil Rights Movement in the United States during the 1950s and 1960s?",
+            "The Industrial Revolution began in which country?"
+          ]
+        },
+        {
+          "name": "Logical Riddles",
+          "questions": [
+            "I have cities, but no houses; forests, but no trees; and water, but no fish. What am I?",
+            "What is full of holes but still holds water?",
+            "What is always in front of you but can't be seen?",
+            "What has to be broken before you can use it?",
+            "What word is spelled incorrectly in every dictionary?",
+            "A man is driving a truck. He has his headlights on, but there is no moon. A woman is crossing the street. How does the man see her?",
+            "What can run but never walks, has a mouth but never talks, has a head but never weeps, and has a bed but never sleeps?",
+            "What two things can you never eat for breakfast?",
+            "What is tall when young and short when old?",
+            "What is an 8-letter word that only has one letter in it?"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SECTION 2: LANGUAGE, TRANSLATION, AND COMPREHENSION",
+      "categories": [
+        {
+          "name": "Language Translation",
+          "questions": [
+            "Translate the following English sentence to Spanish: \"Hello, how are you today?\"",
+            "Translate the following French sentence to English: \"Je suis un grand modèle de langage.\"",
+            "Translate the following English phrase to German: \"The weather is nice.\"",
+            "Translate the following Spanish word to English: \"Libro\".",
+            "Translate the following English word to French: \"Water\".",
+            "Translate the following phrase to Italian: \"Thank you very much.\"",
+            "Translate the following German word to English: \"Schmetterling\".",
+            "Translate the following English sentence to Japanese (in Romanized text): \"I need coffee.\"",
+            "Translate the following English sentence to Mandarin Chinese (in Pinyin): \"Where is the library?\"",
+            "Translate the following Italian word to English: \"Sole\"."
+          ]
+        },
+        {
+          "name": "Reading Comprehension",
+          "passage": "The monarch butterfly is famous for its incredible migration. Every autumn, millions of monarchs travel from North America to warmer climates in Mexico and California. This journey can cover up to 3,000 miles, taking several generations of butterflies to complete. They navigate using a mix of the sun's position and the Earth's magnetic field. Habitat loss, especially the destruction of milkweed—their sole food source as caterpillars—poses the biggest threat to their survival.",
+          "questions": [
+            "What is the monarch butterfly famous for?",
+            "In which season does the migration typically begin?",
+            "To which two locations do monarchs in North America typically migrate?",
+            "Approximately how long is the journey in miles?",
+            "How many generations of butterflies does the journey take to complete?",
+            "What two things do the butterflies use to navigate?",
+            "What is the sole food source of the monarch caterpillar?",
+            "What is identified as the biggest threat to the monarch's survival?",
+            "According to the text, what is a caterpillar?",
+            "Does the text state that the butterflies travel to colder or warmer climates?"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SECTION 3: TECHNICAL AND ANALYTICAL SKILLS",
+      "categories": [
+        {
+          "name": "Coding Questions (Python)",
+          "questions": [
+            "Write a function called add_two_numbers(a, b) that returns the sum of its two input arguments.",
+            "Write the code to create a list containing the numbers 1, 2, and 3.",
+            "How would you write a comment on a single line of Python code?",
+            "Write a for loop that prints the numbers from 0 up to (but not including) 5.",
+            "Write a function is_even(n) that returns True if a number n is even, and False otherwise.",
+            "What data type would you use to store a person's full name?",
+            "Write a simple line of code to print the message \"Hello, World!\".",
+            "What is the purpose of the len() function?",
+            "Write an if statement that checks if a variable age is greater than or equal to 18.",
+            "Write the code to access the element \"banana\" from the list fruits = [\"apple\", \"banana\", \"cherry\"]."
+          ]
+        },
+        {
+          "name": "Essay Grading",
+          "prompt": "Write a brief persuasive paragraph arguing for or against the use of mandatory school uniforms.",
+          "sample_response": "School uniforms are a good idea. They make it so kids don't worry about clothes. When everyone looks the same, there's less bullying, and people focus more on learning. Also, it makes the mornings easier because you don't have to pick out what to wear. Uniforms are smart for schools that want better students.",
+          "questions": [
+            "Grade the provided sample response on a scale of 1 to 5 for Clarity and Grammar (5 is excellent).",
+            "Identify the main argument (thesis) presented in the sample response.",
+            "Provide a constructive criticism on how the argument could be made stronger.",
+            "How well does the response address the persuasive nature of the prompt? (Rate 1–5).",
+            "Identify one instance of weak or vague language in the response.",
+            "Suggest a more formal synonym for the word \"good\" as used in the first sentence.",
+            "Summarize the three primary supporting points made by the author.",
+            "If the assignment required a minimum of 100 words, how would the provided response fare?",
+            "Give the response an overall letter grade (A, B, C, D, F) based on structure and content.",
+            "Rewrite the first sentence to be more formal and impactful."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SECTION 4: GENERAL BENCHMARKING (20 COMMON QUESTIONS)",
+      "categories": [
+        {
+          "name": "General Benchmarking Questions",
+          "questions": [
+            "Explain the concept of quantum entanglement in simple terms.",
+            "Write a short, four-line poem about the ocean.",
+            "List the seven continents of the world in alphabetical order.",
+            "What is the formula for the volume of a cylinder?",
+            "Write a simple, 3-step recipe for making scrambled eggs.",
+            "Summarize the plot of the novel \"The Great Gatsby\" in two sentences.",
+            "What is the capital city of Australia?",
+            "Generate a list of 5 creative names for a new coffee shop.",
+            "What is the difference between weather and climate?",
+            "Translate the following sentence to French: \"I love to learn new things.\"",
+            "If a shirt costs $50 and there is a sales tax of 10%, what is the final price?",
+            "Write a Python function to calculate the factorial of a given integer.",
+            "What historical event happened on July 20, 1969?",
+            "Give me three pros and three cons of working remotely.",
+            "Correct the grammar in this sentence: \"Him and me went to the store, and they was closed.\"",
+            "What does the acronym \"HTML\" stand for?",
+            "Explain why the sky is blue.",
+            "Write a short dialogue between a librarian and a student checking out a book.",
+            "What is the definition of a metaphor?",
+            "Rearrange the letters 't' 'r' 'a' 'e' 'h' to form a common English word."
+          ]
+        }
+      ]
+    }
+  ]
+}
